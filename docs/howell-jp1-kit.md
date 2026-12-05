@@ -80,6 +80,23 @@ To be emissions legal the Jeep must still have a working catalytic converter, EG
 
 GM 10" open element 12342081 / 12342082; K&N 9" 60-1120 / 60-1110; K&N 7" x 2" 60-1320, 7" x 3" 60-1330; Moroso 8-1/2" 66-310.
 
+## Throttle body (for parts lookup)
+
+The Howell PDF has no drawing of the TBI and gives no model or part number for it. **[inferred]** Because the kit uses the GM 1987-91 4.3L V6 TBI, the unit is a **Rochester Model 220**: GM's two-barrel, two-injector TBI. The same family also appeared on the 5.0/5.7 V8s, so when searching for parts specify **4.3L V6, engine code Z**.
+
+| Item | Detail |
+|---|---|
+| Fuel inlet (pressure) | Fitting at the back of the TBI, **driver's side**; 5/16" line from the pump (per the PDF) |
+| Fuel return | **Right rear** of the TBI, routed along the firewall to the old vapor-return line (per the PDF) |
+| Unit ID | GM throttle bodies usually carry a stamped ID number on the casting; record it here when found. It is the most reliable key for a rebuild kit or the inlet fitting |
+| Injector GM numbers, TBI 220 on 4.3L (Z) | 17085056, 17086056, 17087163, 17088062, 17111468, 17112521 (from a [carburetion.com TBI injector list](https://www.carburetion.com/pdfs/injectors_tbi.pdf); not confirmed against the Howell kit) |
+
+Service reference with an exploded diagram of the unit: instruction sheet **50-701-1**, "Off Vehicle Throttle Body Injection Service, Rochester Model 220 (two point T.B.I.)" (2 pages; covers disassembly, cleaning, reassembly, fastener torques, TPS reinstallation and O-ring lubrication). It is on Scribd as [Rochester TBI Service Instructions](https://www.scribd.com/document/955005711/Throttle-Body-Injection-50-701), a user upload that may not stay up, so keep a local copy.
+
+Before buying injectors, read the number printed on the installed injector, or ask Howell which one the JP-1 kit used. **Do not fit 5.0/5.7 V8 TBI injectors**: they flow more than the 4.3 units, and the JP-1 calibration expects 4.3 flow, so the engine would run rich. **[inferred]**
+
+Low fuel pressure (below the 11-12 psi spec) can also make injectors spit instead of atomizing, so do the pressure test before replacing them.
+
 ## Vacuum routing
 
 Port letters are cast/lettered on the TBI. The under-hood diagram is based on a 1990 Wrangler; earlier years vary slightly.
